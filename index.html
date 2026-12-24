@@ -121,331 +121,50 @@
           <span class="star-accent s4" aria-hidden="true">✦</span>
 
           <div class="bouquet-wrapper">
-            <svg class="bouquet-svg" viewBox="0 0 420 500" role="img" aria-label="A romantic bouquet of layered pink roses, soft pink tulips, greenery, and baby's breath wrapped in blush paper with a silk ribbon">
-              <defs>
-                <linearGradient id="paperBackOuter" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#FCE6EF"/>
-                  <stop offset="55%" stop-color="#F5C7DA"/>
-                  <stop offset="100%" stop-color="#EBAAC5"/>
-                </linearGradient>
-                <linearGradient id="paperFoldLeft" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#FFFDFB"/>
-                  <stop offset="65%" stop-color="#FAD9E7"/>
-                  <stop offset="100%" stop-color="#F0B5CE"/>
-                </linearGradient>
-                <linearGradient id="paperFoldRight" x1="100%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#FFF2F7"/>
-                  <stop offset="55%" stop-color="#F5C1D6"/>
-                  <stop offset="100%" stop-color="#E69BB9"/>
-                </linearGradient>
-                <linearGradient id="paperBottom" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#EBAAC5"/>
-                  <stop offset="50%" stop-color="#FCE8F0"/>
-                  <stop offset="100%" stop-color="#E49AB8"/>
-                </linearGradient>
-                <linearGradient id="tissueWhite" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#FFFFFF"/>
-                  <stop offset="100%" stop-color="#FCECF3"/>
-                </linearGradient>
-
-                <radialGradient id="roseDeep" cx="50%" cy="48%" r="55%">
-                  <stop offset="0%" stop-color="#FFF1F6"/>
-                  <stop offset="38%" stop-color="#F4A7C5"/>
-                  <stop offset="78%" stop-color="#E88EAD"/>
-                  <stop offset="100%" stop-color="#CE6D91"/>
-                </radialGradient>
-                <radialGradient id="roseSoft" cx="48%" cy="46%" r="56%">
-                  <stop offset="0%" stop-color="#FFF8FB"/>
-                  <stop offset="42%" stop-color="#F8C8DC"/>
-                  <stop offset="82%" stop-color="#EE9EBC"/>
-                  <stop offset="100%" stop-color="#DB7EA1"/>
-                </radialGradient>
-                <radialGradient id="roseLight" cx="50%" cy="44%" r="56%">
-                  <stop offset="0%" stop-color="#FFFFFF"/>
-                  <stop offset="48%" stop-color="#FBD5E4"/>
-                  <stop offset="88%" stop-color="#F2ABC7"/>
-                  <stop offset="100%" stop-color="#E38FAD"/>
-                </radialGradient>
-
-                <linearGradient id="tulipGradA" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#FFF0F6"/>
-                  <stop offset="52%" stop-color="#F4A7C5"/>
-                  <stop offset="100%" stop-color="#D97398"/>
-                </linearGradient>
-                <linearGradient id="tulipGradB" x1="0%" y1="0%" x2="0%" y2="100%">
-                  <stop offset="0%" stop-color="#FDE2EE"/>
-                  <stop offset="52%" stop-color="#E88EAD"/>
-                  <stop offset="100%" stop-color="#C66387"/>
-                </linearGradient>
-
-                <linearGradient id="leafDark" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#2E604A"/>
-                  <stop offset="100%" stop-color="#1C3C2E"/>
-                </linearGradient>
-                <linearGradient id="leafLight" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#487F66"/>
-                  <stop offset="100%" stop-color="#285240"/>
-                </linearGradient>
-
-                <linearGradient id="ribbonMain" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#C85968"/>
-                  <stop offset="52%" stop-color="#A94452"/>
-                  <stop offset="100%" stop-color="#7B2D38"/>
-                </linearGradient>
-                <linearGradient id="ribbonLight" x1="0%" y1="0%" x2="100%" y2="0%">
-                  <stop offset="0%" stop-color="#DF808E"/>
-                  <stop offset="55%" stop-color="#B84F5E"/>
-                  <stop offset="100%" stop-color="#8C3643"/>
-                </linearGradient>
-                <linearGradient id="goldShimmer" x1="0%" y1="0%" x2="100%" y2="100%">
-                  <stop offset="0%" stop-color="#F2DFB8"/>
-                  <stop offset="50%" stop-color="#D8B77A"/>
-                  <stop offset="100%" stop-color="#B9914E"/>
-                </linearGradient>
-
-                <filter id="bouquetShadow" x="-14%" y="-12%" width="128%" height="128%">
-                  <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#8E3643" flood-opacity="0.14"/>
-                </filter>
-
-                <path id="petalOuter" d="M0 10 C-20 6, -24 -18, 0 -34 C24 -18, 20 6, 0 10 Z"/>
-                <path id="petalMid" d="M0 8 C-15 4, -18 -14, 0 -25 C18 -14, 15 4, 0 8 Z"/>
-                <path id="petalInner" d="M0 6 C-11 2, -13 -10, 0 -17 C13 -10, 11 2, 0 6 Z"/>
-              </defs>
-
-              <g filter="url(#bouquetShadow)">
-                <path d="M116 114 C154 64, 266 64, 304 114 L264 348 L156 348 Z" fill="url(#paperBackOuter)" stroke="#E49EB9" stroke-width="1"/>
-                <path d="M62 162 C94 108, 154 96, 202 138 L178 334 L138 326 Z" fill="#FDF0F5" stroke="#F0B5CE" stroke-width="1"/>
-                <path d="M358 162 C326 108, 266 96, 218 138 L242 334 L282 326 Z" fill="#F6D0E0" stroke="#E49EB9" stroke-width="1"/>
-                <path d="M126 118 C160 72, 260 72, 294 118" fill="none" stroke="url(#goldShimmer)" stroke-width="1.2" opacity="0.8"/>
-
-                <path d="M90 154 Q124 114 156 134 Q188 86 210 112 Q232 86 264 134 Q296 114 330 154 L280 286 L140 286 Z" fill="url(#tissueWhite)" opacity="0.95"/>
-
-                <g>
-                  <path d="M150 220 C128 175, 114 142, 102 118" fill="none" stroke="#234B3A" stroke-width="2" stroke-linecap="round"/>
-                  <ellipse cx="106" cy="128" rx="9" ry="18" transform="rotate(-48 106 128)" fill="url(#leafDark)"/>
-                  <ellipse cx="122" cy="148" rx="10" ry="20" transform="rotate(-62 122 148)" fill="url(#leafLight)"/>
-                  <ellipse cx="108" cy="166" rx="9" ry="18" transform="rotate(-74 108 166)" fill="url(#leafDark)"/>
-                  <ellipse cx="136" cy="116" rx="10" ry="22" transform="rotate(-26 136 116)" fill="url(#leafLight)"/>
-
-                  <path d="M270 220 C292 175, 306 142, 318 118" fill="none" stroke="#234B3A" stroke-width="2" stroke-linecap="round"/>
-                  <ellipse cx="314" cy="128" rx="9" ry="18" transform="rotate(48 314 128)" fill="url(#leafDark)"/>
-                  <ellipse cx="298" cy="148" rx="10" ry="20" transform="rotate(62 298 148)" fill="url(#leafLight)"/>
-                  <ellipse cx="312" cy="166" rx="9" ry="18" transform="rotate(74 312 166)" fill="url(#leafDark)"/>
-                  <ellipse cx="284" cy="116" rx="10" ry="22" transform="rotate(26 284 116)" fill="url(#leafLight)"/>
-
-                  <ellipse cx="192" cy="96" rx="9" ry="26" transform="rotate(-12 192 96)" fill="url(#leafDark)"/>
-                  <ellipse cx="228" cy="96" rx="9" ry="26" transform="rotate(12 228 96)" fill="url(#leafDark)"/>
-                  <ellipse cx="210" cy="88" rx="8" ry="24" fill="url(#leafLight)"/>
-
-                  <ellipse cx="132" cy="236" rx="12" ry="26" transform="rotate(-68 132 236)" fill="url(#leafDark)"/>
-                  <ellipse cx="288" cy="236" rx="12" ry="26" transform="rotate(68 288 236)" fill="url(#leafDark)"/>
+            <img
+              class="bouquet-img"
+              src="bouquet-tulips.png"
+              alt="A bouquet of pink tulips, baby's breath, and forget-me-nots wrapped in blush paper with a pink bow"
+            >
+            <div class="bouquet-butterfly" aria-hidden="true">
+              <svg viewBox="0 0 80 64" width="68" height="54">
+                <defs>
+                  <linearGradient id="wingLeftGrad" x1="100%" y1="50%" x2="0%" y2="0%">
+                    <stop offset="0%" stop-color="#FFE680"/>
+                    <stop offset="55%" stop-color="#FFBA82"/>
+                    <stop offset="100%" stop-color="#F27996"/>
+                  </linearGradient>
+                  <linearGradient id="wingRightGrad" x1="0%" y1="50%" x2="100%" y2="0%">
+                    <stop offset="0%" stop-color="#FFE680"/>
+                    <stop offset="55%" stop-color="#FFBA82"/>
+                    <stop offset="100%" stop-color="#F27996"/>
+                  </linearGradient>
+                  <linearGradient id="hindWingGrad" x1="50%" y1="0%" x2="50%" y2="100%">
+                    <stop offset="0%" stop-color="#FFD384"/>
+                    <stop offset="100%" stop-color="#F48FA8"/>
+                  </linearGradient>
+                </defs>
+                <g class="butterfly-wing wing-left">
+                  <path d="M40 31 C28 10, 8 10, 10 27 C12 37, 27 37, 40 34 Z" fill="url(#wingLeftGrad)" stroke="#C96A7E" stroke-width="1.1"/>
+                  <path d="M40 34 C26 37, 15 51, 25 56 C33 59, 38 48, 40 36 Z" fill="url(#hindWingGrad)" stroke="#C96A7E" stroke-width="1"/>
+                  <circle cx="16" cy="20" r="1.8" fill="#9B4D5B" opacity="0.55"/>
+                  <circle cx="14" cy="26" r="1.4" fill="#9B4D5B" opacity="0.55"/>
+                  <circle cx="22" cy="50" r="1.3" fill="#9B4D5B" opacity="0.5"/>
                 </g>
-
-                <g fill="#A94452">
-                  <circle cx="134" cy="138" r="4.2"/>
-                  <circle cx="143" cy="131" r="3.6"/>
-                  <circle cx="127" cy="146" r="3.4"/>
-                  <circle cx="286" cy="138" r="4.2"/>
-                  <circle cx="277" cy="131" r="3.6"/>
-                  <circle cx="293" cy="146" r="3.4"/>
+                <g class="butterfly-wing wing-right">
+                  <path d="M40 31 C52 10, 72 10, 70 27 C68 37, 53 37, 40 34 Z" fill="url(#wingRightGrad)" stroke="#C96A7E" stroke-width="1.1"/>
+                  <path d="M40 34 C54 37, 65 51, 55 56 C47 59, 42 48, 40 36 Z" fill="url(#hindWingGrad)" stroke="#C96A7E" stroke-width="1"/>
+                  <circle cx="64" cy="20" r="1.8" fill="#9B4D5B" opacity="0.55"/>
+                  <circle cx="66" cy="26" r="1.4" fill="#9B4D5B" opacity="0.55"/>
+                  <circle cx="58" cy="50" r="1.3" fill="#9B4D5B" opacity="0.5"/>
                 </g>
-                <g fill="#FFF5F9" opacity="0.72">
-                  <circle cx="132.8" cy="136.6" r="1.2"/>
-                  <circle cx="142" cy="129.8" r="1"/>
-                  <circle cx="284.8" cy="136.6" r="1.2"/>
-                  <circle cx="276" cy="129.8" r="1"/>
-                </g>
-
-                <g transform="translate(124, 180) rotate(-32)">
-                  <path d="M-2 36 C-26 24, -28 -10, -14 -24 C-4 -16, -1 2, -2 36 Z" fill="url(#tulipGradB)"/>
-                  <path d="M2 36 C26 24, 28 -10, 14 -24 C4 -16, 1 2, 2 36 Z" fill="url(#tulipGradB)"/>
-                  <path d="M0 38 C-18 28, -16 -8, 0 -28 C16 -8, 18 28, 0 38 Z" fill="url(#tulipGradA)"/>
-                  <path d="M-4 28 C-9 12, -7 -6, 0 -18" fill="none" stroke="#FFF9F5" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
-                </g>
-
-                <g transform="translate(296, 180) rotate(32)">
-                  <path d="M-2 36 C-26 24, -28 -10, -14 -24 C-4 -16, -1 2, -2 36 Z" fill="url(#tulipGradB)"/>
-                  <path d="M2 36 C26 24, 28 -10, 14 -24 C4 -16, 1 2, 2 36 Z" fill="url(#tulipGradB)"/>
-                  <path d="M0 38 C-18 28, -16 -8, 0 -28 C16 -8, 18 28, 0 38 Z" fill="url(#tulipGradA)"/>
-                  <path d="M4 28 C9 12, 7 -6, 0 -18" fill="none" stroke="#FFF9F5" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
-                </g>
-
-                <g transform="translate(168, 134) rotate(-14) scale(0.92)">
-                  <path d="M-2 36 C-26 24, -28 -10, -14 -24 C-4 -16, -1 2, -2 36 Z" fill="url(#tulipGradA)"/>
-                  <path d="M2 36 C26 24, 28 -10, 14 -24 C4 -16, 1 2, 2 36 Z" fill="url(#tulipGradB)"/>
-                  <path d="M0 38 C-18 28, -16 -8, 0 -28 C16 -8, 18 28, 0 38 Z" fill="url(#tulipGradA)"/>
-                  <path d="M-4 28 C-9 12, -7 -6, 0 -18" fill="none" stroke="#FFF9F5" stroke-width="1.8" stroke-linecap="round" opacity="0.6"/>
-                </g>
-
-                <g transform="translate(252, 134) rotate(14) scale(0.92)">
-                  <path d="M-2 36 C-26 24, -28 -10, -14 -24 C-4 -16, -1 2, -2 36 Z" fill="url(#tulipGradB)"/>
-                  <path d="M2 36 C26 24, 28 -10, 14 -24 C4 -16, 1 2, 2 36 Z" fill="url(#tulipGradA)"/>
-                  <path d="M0 38 C-18 28, -16 -8, 0 -28 C16 -8, 18 28, 0 38 Z" fill="url(#tulipGradB)"/>
-                  <path d="M4 28 C9 12, 7 -6, 0 -18" fill="none" stroke="#FFF9F5" stroke-width="1.8" stroke-linecap="round" opacity="0.58"/>
-                </g>
-
-                <g transform="translate(210, 118) scale(0.72) rotate(18)">
-                  <g fill="url(#roseLight)" stroke="rgba(255,249,245,0.65)" stroke-width="1">
-                    <use href="#petalOuter" transform="rotate(0)"/>
-                    <use href="#petalOuter" transform="rotate(72)"/>
-                    <use href="#petalOuter" transform="rotate(144)"/>
-                    <use href="#petalOuter" transform="rotate(216)"/>
-                    <use href="#petalOuter" transform="rotate(288)"/>
-                  </g>
-                  <g fill="url(#roseSoft)" stroke="rgba(255,249,245,0.65)" stroke-width="0.9">
-                    <use href="#petalMid" transform="rotate(36)"/>
-                    <use href="#petalMid" transform="rotate(108)"/>
-                    <use href="#petalMid" transform="rotate(180)"/>
-                    <use href="#petalMid" transform="rotate(252)"/>
-                    <use href="#petalMid" transform="rotate(324)"/>
-                  </g>
-                  <circle cx="0" cy="0" r="8" fill="#FFF3F8"/>
-                  <path d="M-4 -1 C-4 -5, 4 -5, 4 -1 C4 3, -2 4, -2 1" fill="none" stroke="#E287A8" stroke-width="1.6" stroke-linecap="round"/>
-                </g>
-
-                <g transform="translate(154, 212) scale(0.98) rotate(-14)">
-                  <g fill="url(#roseDeep)" stroke="rgba(255,245,249,0.55)" stroke-width="0.9">
-                    <use href="#petalOuter" transform="rotate(0)"/>
-                    <use href="#petalOuter" transform="rotate(72)"/>
-                    <use href="#petalOuter" transform="rotate(144)"/>
-                    <use href="#petalOuter" transform="rotate(216)"/>
-                    <use href="#petalOuter" transform="rotate(288)"/>
-                  </g>
-                  <g fill="url(#roseSoft)" stroke="rgba(255,249,245,0.6)" stroke-width="0.9">
-                    <use href="#petalMid" transform="rotate(36)"/>
-                    <use href="#petalMid" transform="rotate(108)"/>
-                    <use href="#petalMid" transform="rotate(180)"/>
-                    <use href="#petalMid" transform="rotate(252)"/>
-                    <use href="#petalMid" transform="rotate(324)"/>
-                  </g>
-                  <g fill="url(#roseLight)" stroke="rgba(255,253,251,0.75)" stroke-width="0.8">
-                    <use href="#petalInner" transform="rotate(15)"/>
-                    <use href="#petalInner" transform="rotate(105)"/>
-                    <use href="#petalInner" transform="rotate(195)"/>
-                    <use href="#petalInner" transform="rotate(285)"/>
-                  </g>
-                  <circle cx="0" cy="0" r="7.5" fill="#FFF2F7"/>
-                  <path d="M-4.5 -1 C-4.5 -5.5, 4.5 -5.5, 4.5 -1 C4.5 3.5, -2.5 4.5, -2.5 1 C-2.5 -1.5, 1.8 -1.5, 1.8 1" fill="none" stroke="#D97398" stroke-width="1.6" stroke-linecap="round"/>
-                </g>
-
-                <g transform="translate(266, 212) scale(0.98) rotate(22)">
-                  <g fill="url(#roseSoft)" stroke="rgba(255,249,245,0.6)" stroke-width="0.9">
-                    <use href="#petalOuter" transform="rotate(0)"/>
-                    <use href="#petalOuter" transform="rotate(72)"/>
-                    <use href="#petalOuter" transform="rotate(144)"/>
-                    <use href="#petalOuter" transform="rotate(216)"/>
-                    <use href="#petalOuter" transform="rotate(288)"/>
-                  </g>
-                  <g fill="url(#roseDeep)" stroke="rgba(255,249,245,0.58)" stroke-width="0.9">
-                    <use href="#petalMid" transform="rotate(36)"/>
-                    <use href="#petalMid" transform="rotate(108)"/>
-                    <use href="#petalMid" transform="rotate(180)"/>
-                    <use href="#petalMid" transform="rotate(252)"/>
-                    <use href="#petalMid" transform="rotate(324)"/>
-                  </g>
-                  <g fill="url(#roseLight)" stroke="rgba(255,253,251,0.75)" stroke-width="0.8">
-                    <use href="#petalInner" transform="rotate(15)"/>
-                    <use href="#petalInner" transform="rotate(105)"/>
-                    <use href="#petalInner" transform="rotate(195)"/>
-                    <use href="#petalInner" transform="rotate(285)"/>
-                  </g>
-                  <circle cx="0" cy="0" r="7.5" fill="#FFF4F8"/>
-                  <path d="M-4.5 -1 C-4.5 -5.5, 4.5 -5.5, 4.5 -1 C4.5 3.5, -2.5 4.5, -2.5 1 C-2.5 -1.5, 1.8 -1.5, 1.8 1" fill="none" stroke="#E287A8" stroke-width="1.6" stroke-linecap="round"/>
-                </g>
-
-                <g transform="translate(210, 168) scale(1.08)">
-                  <g fill="url(#roseSoft)" stroke="rgba(255,249,245,0.62)" stroke-width="0.9">
-                    <use href="#petalOuter" transform="rotate(8)"/>
-                    <use href="#petalOuter" transform="rotate(80)"/>
-                    <use href="#petalOuter" transform="rotate(152)"/>
-                    <use href="#petalOuter" transform="rotate(224)"/>
-                    <use href="#petalOuter" transform="rotate(296)"/>
-                  </g>
-                  <g fill="url(#roseDeep)" stroke="rgba(255,249,245,0.62)" stroke-width="0.9">
-                    <use href="#petalMid" transform="rotate(44)"/>
-                    <use href="#petalMid" transform="rotate(116)"/>
-                    <use href="#petalMid" transform="rotate(188)"/>
-                    <use href="#petalMid" transform="rotate(260)"/>
-                    <use href="#petalMid" transform="rotate(332)"/>
-                  </g>
-                  <g fill="url(#roseLight)" stroke="rgba(255,253,251,0.78)" stroke-width="0.85">
-                    <use href="#petalInner" transform="rotate(20)"/>
-                    <use href="#petalInner" transform="rotate(110)"/>
-                    <use href="#petalInner" transform="rotate(200)"/>
-                    <use href="#petalInner" transform="rotate(290)"/>
-                  </g>
-                  <circle cx="0" cy="0" r="8" fill="#FFF7FA"/>
-                  <path d="M-5 -1 C-5 -6, 5 -6, 5 -1 C5 4, -2.8 5, -2.8 1 C-2.8 -1.8, 2 -1.8, 2 1" fill="none" stroke="#DB7EA1" stroke-width="1.7" stroke-linecap="round"/>
-                </g>
-
-                <g transform="translate(210, 238) scale(1.04) rotate(36)">
-                  <g fill="url(#roseLight)" stroke="rgba(255,249,245,0.68)" stroke-width="0.9">
-                    <use href="#petalOuter" transform="rotate(0)"/>
-                    <use href="#petalOuter" transform="rotate(72)"/>
-                    <use href="#petalOuter" transform="rotate(144)"/>
-                    <use href="#petalOuter" transform="rotate(216)"/>
-                    <use href="#petalOuter" transform="rotate(288)"/>
-                  </g>
-                  <g fill="url(#roseSoft)" stroke="rgba(255,249,245,0.65)" stroke-width="0.9">
-                    <use href="#petalMid" transform="rotate(36)"/>
-                    <use href="#petalMid" transform="rotate(108)"/>
-                    <use href="#petalMid" transform="rotate(180)"/>
-                    <use href="#petalMid" transform="rotate(252)"/>
-                    <use href="#petalMid" transform="rotate(324)"/>
-                  </g>
-                  <g fill="url(#roseDeep)" stroke="rgba(255,253,251,0.75)" stroke-width="0.8">
-                    <use href="#petalInner" transform="rotate(15)"/>
-                    <use href="#petalInner" transform="rotate(105)"/>
-                    <use href="#petalInner" transform="rotate(195)"/>
-                    <use href="#petalInner" transform="rotate(285)"/>
-                  </g>
-                  <circle cx="0" cy="0" r="7.5" fill="#FFF5F9"/>
-                  <path d="M-4.5 -1 C-4.5 -5.5, 4.5 -5.5, 4.5 -1 C4.5 3.5, -2.5 4.5, -2.5 1" fill="none" stroke="#E287A8" stroke-width="1.6" stroke-linecap="round"/>
-                </g>
-
-                <g fill="#FFFDFB" stroke="#F8C8DC" stroke-width="0.6">
-                  <circle cx="104" cy="202" r="4.8"/>
-                  <circle cx="114" cy="212" r="3.8"/>
-                  <circle cx="98" cy="216" r="3.4"/>
-                  <circle cx="122" cy="198" r="3.2"/>
-                  <circle cx="316" cy="202" r="4.8"/>
-                  <circle cx="306" cy="212" r="3.8"/>
-                  <circle cx="322" cy="216" r="3.4"/>
-                  <circle cx="298" cy="198" r="3.2"/>
-                  <circle cx="182" cy="108" r="4"/>
-                  <circle cx="238" cy="108" r="4"/>
-                  <circle cx="174" cy="176" r="3.4"/>
-                  <circle cx="246" cy="176" r="3.4"/>
-                </g>
-
-                <g fill="url(#goldShimmer)">
-                  <circle cx="146" cy="166" r="2.2"/>
-                  <circle cx="274" cy="166" r="2.2"/>
-                  <circle cx="186" cy="208" r="2"/>
-                  <circle cx="234" cy="208" r="2"/>
-                </g>
-
-                <path d="M74 228 C118 252, 174 276, 232 292 L218 374 L154 368 Z" fill="url(#paperFoldLeft)" stroke="#E5A2BD" stroke-width="1"/>
-                <path d="M346 228 C298 252, 238 278, 186 296 L202 374 L266 368 Z" fill="url(#paperFoldRight)" stroke="#DA8FAF" stroke-width="1"/>
-                <path d="M74 228 C122 254, 174 276, 210 288 C246 276, 298 254, 346 228" fill="none" stroke="url(#goldShimmer)" stroke-width="1.8" stroke-linecap="round"/>
-
-                <path d="M156 366 L264 366 L246 474 Q210 488 174 474 Z" fill="url(#paperBottom)" stroke="#E39BB8" stroke-width="1"/>
-                <line x1="194" y1="378" x2="188" y2="472" stroke="#D989AA" stroke-width="1" opacity="0.35"/>
-                <line x1="226" y1="378" x2="232" y2="472" stroke="#D989AA" stroke-width="1" opacity="0.35"/>
-
-                <path d="M150 356 Q210 366 270 356 L267 378 Q210 388 153 378 Z" fill="url(#ribbonMain)"/>
-                <path d="M151 359 Q210 369 269 359" fill="none" stroke="url(#goldShimmer)" stroke-width="0.9" opacity="0.8"/>
-
-                <path d="M202 368 L164 452 L179 444 L188 460 L210 374 Z" fill="#7B2D38"/>
-                <path d="M218 368 L256 452 L241 444 L232 460 L210 374 Z" fill="#A94452"/>
-
-                <path d="M204 368 C162 328, 126 350, 148 380 C162 398, 188 382, 204 368 Z" fill="url(#ribbonMain)" stroke="url(#goldShimmer)" stroke-width="0.9"/>
-                <path d="M216 368 C258 328, 294 350, 272 380 C258 398, 232 382, 216 368 Z" fill="url(#ribbonLight)" stroke="url(#goldShimmer)" stroke-width="0.9"/>
-                <path d="M192 364 C172 346, 152 356, 160 372" fill="none" stroke="#E48996" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
-                <path d="M228 364 C248 346, 268 356, 260 372" fill="none" stroke="#F0A5B0" stroke-width="2" stroke-linecap="round" opacity="0.55"/>
-                <rect x="196" y="355" width="28" height="26" rx="9" fill="url(#ribbonLight)" stroke="url(#goldShimmer)" stroke-width="1"/>
-              </g>
-            </svg>
+                <ellipse cx="40" cy="35" rx="2.5" ry="11.5" fill="#4A3128"/>
+                <circle cx="40" cy="22.5" r="2.6" fill="#4A3128"/>
+                <path d="M39 20.5 Q33 12 28 13.5 M41 20.5 Q47 12 52 13.5" fill="none" stroke="#4A3128" stroke-width="1.3" stroke-linecap="round"/>
+                <circle cx="28" cy="13.5" r="1.2" fill="#4A3128"/>
+                <circle cx="52" cy="13.5" r="1.2" fill="#4A3128"/>
+              </svg>
+            </div>
           </div>
         </div>
       </section>
